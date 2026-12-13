@@ -34,6 +34,7 @@ Feito do zero por @erickkvss no TikTok e @erick.kvss no Instagram.
 - Ícone de login ao lado do ícone de casa (Página inicial) no menu ⋮, que abre a aba de **Login Google**
 - A conta fica salva: a sessão do Google persiste nos cookies do navegador e é reconhecida nos outros sites
 - Janelas de login que abrem em outra janela são abertas em uma **nova aba**, em vez de travarem a página
+- **Microfone sob demanda**: nenhum pedido ao abrir; o Android só pergunta quando um site pede o microfone, e o áudio só é liberado se você aceitar (pedidos de câmera são negados)
 
 ### Histórico e favoritos
 
@@ -67,10 +68,10 @@ Sem depender do DownloadManager do Android — travamentos de fila não prendem 
 
 Baixe o APK mais recente na aba **[Releases](https://github.com/erickGG123/better-browse/releases)** deste repositório:
 
-- **Versão:** 3.18 (`versionCode` 30)
+- **Versão:** 3.19 (`versionCode` 31)
 - **Arquivo:** `Better.Browse.apk`
 - **Tamanho:** ~146 KB
-- **SHA-256:** `ec396cf793bc392e7dc0585dd014530f1d23e140665b682f52204b90cacbda9f`
+- **SHA-256:** `5f2c94358d9ace8f06653d34a49a514de79cfc82d9352dcaa976c70349f017ff`
 
 ### Como instalar
 
