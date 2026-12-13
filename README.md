@@ -41,6 +41,10 @@ Feito do zero por @erickkvss no TikTok e @erick.kvss no Instagram.
 - Favoritar páginas com a estrela da barra, e remover itens do histórico/favoritos com toque longo
 - Opção separada **Limpar cache e cookies** para apagar cache e sessões quando quiser
 
+### Atualização pelo GitHub
+
+- Ao abrir, o navegador confere a Release mais recente no GitHub: havendo versão nova, ele abre direto a página da Release e os outros sites ficam bloqueados até você atualizar (e voltam para o GitHub se tentar mudar de site)
+
 ### Downloads próprios
 
 Sem depender do DownloadManager do Android — travamentos de fila não prendem mais os downloads:
@@ -62,10 +66,10 @@ Sem depender do DownloadManager do Android — travamentos de fila não prendem 
 
 Baixe o APK mais recente na aba **[Releases](https://github.com/erickGG123/better-browse/releases)** deste repositório:
 
-- **Versão:** 3.10 (`versionCode` 22)
+- **Versão:** 3.11 (`versionCode` 23)
 - **Arquivo:** `Better.Browse.apk`
 - **Tamanho:** ~138 KB
-- **SHA-256:** `8c590c3fbbf817d5d304230e4063b06e1c899dbbf55ccdb0d3f50617fa0b18dd`
+- **SHA-256:** `d9c4aea03316f76c278dbb848680122846934e8f298fe545b264abcb0fb217ae`
 
 ### Como instalar
 
