@@ -18,6 +18,7 @@ Feito do zero por @erickkvss no TikTok e @erick.kvss no Instagram.
 - Terminal de vidro translúcido em tudo: barra, menu ⋮, diálogos, histórico, favoritos e tela de Downloads
 - **Cantos arredondados** em todos os menus, botões, diálogos e cards — nada de ponta viva
 - **Idioma do navegador configurável** nas Configurações, com busca para achar seu idioma (textos traduzidos em português, inglês, espanhol, francês, alemão e italiano; demais idiomas da lista usam inglês nos textos ainda não traduzidos)
+- **Widget Limpar RAM** na tela inicial: mostra a memória livre e limpa os processos em segundo plano com um toque
 - Barra de progresso fina de carregamento, barra de status imersiva e suporte ao recorte da câmera
 
 ### Navegação
@@ -70,10 +71,10 @@ Sem depender do DownloadManager do Android — travamentos de fila não prendem 
 
 Baixe o APK mais recente na aba **[Releases](https://github.com/erickGG123/better-browse/releases)** deste repositório:
 
-- **Versão:** 3.31 (`versionCode` 43)
+- **Versão:** 3.32 (`versionCode` 44)
 - **Arquivo:** `Better.Browse.apk`
-- **Tamanho:** ~194 KB
-- **SHA-256:** `b437d94a9c40b03ad3f99ce7564444cb9d9ecdf6ddb38aeabf4eb62a4c655192`
+- **Tamanho:** ~198 KB
+- **SHA-256:** `dd73fae0669cd1481f16ecdbce3756342893370263fe991c0aa381cd400287fe`
 
 ### Como instalar
 
