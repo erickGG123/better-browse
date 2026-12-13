@@ -46,6 +46,7 @@ Feito do zero por @erickkvss no TikTok e @erick.kvss no Instagram.
 ### Atualização pelo GitHub
 
 - Ao abrir, o navegador confere a Release mais recente no GitHub: havendo versão nova, ele **baixa o APK automaticamente** e abre o instalador em seguida (só falta tocar em Instalar, exigência do Android); os outros sites continuam funcionando normalmente enquanto isso (sem trava)
+- **Baixar imagem**: toque longo na foto (ou clique direito do mouse sobre ela) pergunta se quer baixar a imagem; qualquer link também pode ser baixado pelo toque longo
 
 ### Downloads próprios
 
@@ -68,10 +69,10 @@ Sem depender do DownloadManager do Android — travamentos de fila não prendem 
 
 Baixe o APK mais recente na aba **[Releases](https://github.com/erickGG123/better-browse/releases)** deste repositório:
 
-- **Versão:** 3.24 (`versionCode` 36)
+- **Versão:** 3.26 (`versionCode` 38)
 - **Arquivo:** `Better.Browse.apk`
 - **Tamanho:** ~150 KB
-- **SHA-256:** `5e1fb1ad4ff5c6ef2b8fd0d44426483f796177e570b3d8f12c1187ae09b5ca3e`
+- **SHA-256:** `380805ffd17e4825caf4eaa4ebfdb46989ff9a8526a7e8f408eced8e6f47e926`
 
 ### Como instalar
 
