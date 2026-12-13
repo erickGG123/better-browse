@@ -17,6 +17,7 @@ Feito do zero por @erickkvss no TikTok e @erick.kvss no Instagram.
 - Barra de pesquisa flutuante na parte inferior, **sempre visível** (só some em tela cheia)
 - Terminal de vidro translúcido em tudo: barra, menu ⋮, diálogos, histórico, favoritos e tela de Downloads
 - **Cantos arredondados** em todos os menus, botões, diálogos e cards — nada de ponta viva
+- **Idioma do navegador configurável** nas Configurações, com busca para achar seu idioma (textos traduzidos em português, inglês, espanhol, francês, alemão e italiano; demais idiomas da lista usam inglês nos textos ainda não traduzidos)
 - Barra de progresso fina de carregamento, barra de status imersiva e suporte ao recorte da câmera
 
 ### Navegação
@@ -34,7 +35,7 @@ Feito do zero por @erickkvss no TikTok e @erick.kvss no Instagram.
 - Ícone de login ao lado do ícone de casa (Página inicial) no menu ⋮, que abre a aba de **Login Google**
 - A conta fica salva: a sessão do Google persiste nos cookies do navegador e é reconhecida nos outros sites
 - Janelas de login que abrem em outra janela são abertas em uma **nova aba**, em vez de travarem a página
-- **Microfone sob demanda**: nenhum pedido ao abrir; o Android só pergunta quando um site pede o microfone, e o áudio só é liberado se você aceitar (pedidos de câmera são negados)
+- **Microfone sob demanda**: nenhum pedido ao abrir; o Android só pergunta quando um site pede o microfone, e o áudio só é liberado se você aceitar (pedidos de câmera são negados); **transcrição de voz somente em português**, fixa e sem opção de troca
 
 ### Histórico e favoritos
 
@@ -69,10 +70,10 @@ Sem depender do DownloadManager do Android — travamentos de fila não prendem 
 
 Baixe o APK mais recente na aba **[Releases](https://github.com/erickGG123/better-browse/releases)** deste repositório:
 
-- **Versão:** 3.28 (`versionCode` 40)
+- **Versão:** 3.31 (`versionCode` 43)
 - **Arquivo:** `Better.Browse.apk`
-- **Tamanho:** ~162 KB
-- **SHA-256:** `e8dcf280086485e1979cdecd5b05494694a51efb697fe844a873c7eebffa8f73`
+- **Tamanho:** ~194 KB
+- **SHA-256:** `b437d94a9c40b03ad3f99ce7564444cb9d9ecdf6ddb38aeabf4eb62a4c655192`
 
 ### Como instalar
 
