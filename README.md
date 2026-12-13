@@ -68,10 +68,10 @@ Sem depender do DownloadManager do Android — travamentos de fila não prendem 
 
 Baixe o APK mais recente na aba **[Releases](https://github.com/erickGG123/better-browse/releases)** deste repositório:
 
-- **Versão:** 3.22 (`versionCode` 34)
+- **Versão:** 3.23 (`versionCode` 35)
 - **Arquivo:** `Better.Browse.apk`
 - **Tamanho:** ~150 KB
-- **SHA-256:** `d501f0490204b780baa66ffaea170c16a5def972dcb8ec74dc45aa349c6da3bb`
+- **SHA-256:** `d508711ded8d2039ef4908a2eacdb595d8eaf44afca1a7751eba84d79de23c56`
 
 ### Como instalar
 
