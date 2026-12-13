@@ -25,6 +25,7 @@ Feito do zero por @erickkvss no TikTok e @erick.kvss no Instagram.
 - Atalhos no topo do menu ⋮: **Voltar**, **Avançar**, **Recarregar**, **Página inicial**, **Login Google** e **Compartilhar**
 - **Abas** com contador, nova guia e fechar guia
 - Toque longo em um link: abrir em nova guia, abrir o link ou copiar o endereço
+- **Modo PC** ativável e desativável no menu ⋮, por aba (igual ao modo PC do Chrome): o site é recarregado com User-Agent de desktop
 - Zoom de página por pinça, tela cheia manual pelo menu e tela cheia automática de vídeo/xCloud
 - As sugestões de pesquisa do Google **não ficam por cima** dos botões da barra
 
@@ -66,10 +67,10 @@ Sem depender do DownloadManager do Android — travamentos de fila não prendem 
 
 Baixe o APK mais recente na aba **[Releases](https://github.com/erickGG123/better-browse/releases)** deste repositório:
 
-- **Versão:** 3.15 (`versionCode` 27)
+- **Versão:** 3.16 (`versionCode` 28)
 - **Arquivo:** `Better.Browse.apk`
-- **Tamanho:** ~142 KB
-- **SHA-256:** `8c177e2e6760b1e393616beae97c2f127cdf280853d00f7721156ef025335cd2`
+- **Tamanho:** ~146 KB
+- **SHA-256:** `227ca0241c661cdf63f2af5e345e577473e0ceb391cc8780ccbcddfb17d400ef`
 
 ### Como instalar
 
