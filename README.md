@@ -71,7 +71,7 @@ Baixe o APK mais recente na aba **[Releases](https://github.com/erickGG123/bette
 
 - **Versão:** 3.26 (`versionCode` 38)
 - **Arquivo:** `Better.Browse.apk`
-- **Tamanho:** ~150 KB
+- **Tamanho:** ~162 KB
 - **SHA-256:** `380805ffd17e4825caf4eaa4ebfdb46989ff9a8526a7e8f408eced8e6f47e926`
 
 ### Como instalar
